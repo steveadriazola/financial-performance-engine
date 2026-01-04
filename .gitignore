@@ -1,0 +1,67 @@
+# ==============================
+# Python bytecode / caches
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================
+# Virtual environments
+# ==============================
+.venv/
+venv/
+env/
+
+# ==============================
+# Dotenv secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Coverage / reports
+# ==============================
+.coverage
+coverage.xml
+htmlcov/
+*.log
+
+# ==============================
+# Build / packaging
+# ==============================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==============================
+# Tooling caches
+# ==============================
+.tox/
+.nox/
+.cache/
+
+# ==============================
+# Notebooks (optional)
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# OS / editor junk
+# ==============================
+.DS_Store
+Thumbs.db
+.idea/
+
+# Keep VS Code repo settings, ignore everything else inside .vscode
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Windows "Mark of the Web" metadata (can leak into WSL)
+*:Zone.Identifier
+
